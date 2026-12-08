@@ -1,0 +1,35 @@
+# Bahar Hançer Pilates & Yoga
+
+> Bahar Hançer Pilates & Yoga, Mersin Toroslar'da kadınlara özel hizmet veren butik bir Pilates ve Yoga stüdyosudur. Reformer Pilates, Cadillac, Hamak Yogası, Hamile Pilatesi ve Klinik Pilates seansları sunar.
+
+Bu dosya sitenin yapay zekâ sistemleri için hazırlanmış kısa içerik haritasıdır. İşletme hakkındaki ayrıntılı ve toplu içerik için [llms-full.txt](https://mersinpilates.com.tr/llms-full.txt) kullanılmalıdır. İşletmenin resmî web alan adı mersinpilates.com.tr'dir. Sağlıkla ilgili bilgiler genel bilgilendirme amaçlıdır; tıbbi tanı veya tedavi yerine geçmez.
+
+## Temel sayfalar
+
+- [Ana sayfa](https://mersinpilates.com.tr/): Stüdyonun yaklaşımı, hizmetleri, Google yorumları, SSS, adres ve iletişim bilgileri.
+- [Mersin Pilates Salonu](https://mersinpilates.com.tr/mersin-pilates-salonu/): Toroslar'daki kadınlara özel butik stüdyo, ders çeşitleri ve ilk randevu bilgileri.
+- [Mersin Pilates Hocası Bahar Hançer](https://mersinpilates.com.tr/mersin-pilates-hocasi-bahar-hancer/): Bahar Hançer'in eğitmenlik yaklaşımı, yakın takip ve güvenli pratik anlayışı.
+- [Toroslar Reformer Pilates](https://mersinpilates.com.tr/reformer-pilates-toroslar/): Reformer ve Cadillac derslerinin kapsamı, uygunluk bilgileri ve en fazla 5-7 kişilik küçük grup düzeni.
+- [Mersin Hamak Yogası](https://mersinpilates.com.tr/mersin-hamak-yogasi/): Aerial Yoga deneyimi, esneklik ve güvenli başlangıç bilgileri.
+- [Toroslar Hamile ve Klinik Pilates](https://mersinpilates.com.tr/toroslar-hamile-klinik-pilates/): Hamilelik ve fiziksel hassasiyet dönemleri için kişiye özel, kontrollü hareket yaklaşımı.
+- [Üyelik ve Ders Kuralları](https://mersinpilates.com.tr/uyelik-ve-ders-kurallari/): Paket süresi, telafi, iptal, paket dondurma ve stüdyo kullanım esasları.
+- [Gizlilik Politikası ve KVKK](https://mersinpilates.com.tr/gizlilik-politikasi/): Veri sorumlusu, kişisel veri işleme amaçları, aktarım, saklama ve ilgili kişi hakları.
+- [Kullanım Koşulları](https://mersinpilates.com.tr/kullanim-kosullari/): Web sitesi ve içerik kullanım esasları.
+- [Çerez Politikası](https://mersinpilates.com.tr/cerez-politikasi/): Zorunlu, ölçüm ve reklam teknolojileri ile tercih yönetimi.
+
+## Makine tarafından okunabilir kaynaklar
+
+- [Tam içerik özeti](https://mersinpilates.com.tr/llms-full.txt): İşletme bilgileri, hizmet ayrıntıları, SSS, yorumlar ve iletişim bilgileri.
+- [XML site haritası](https://mersinpilates.com.tr/sitemap.xml): İndekslenebilir site sayfaları.
+- [Robots kuralları](https://mersinpilates.com.tr/robots.txt): Tarayıcı erişim izinleri.
+
+## Harici ve sosyal kaynaklar
+
+- [Bahar Hançer Pilates Blog](https://mersinpilates.com.tr/blog/): Pilates, Yoga, postür ve sağlıklı hareket konularındaki bilgilendirici yazılar.
+- [Instagram](https://www.instagram.com/baharhancerpilates/): Stüdyo paylaşımları ve güncel içerikler.
+- [Facebook](https://www.facebook.com/baharhancerpilates): Stüdyo duyuruları ve sosyal içerikler.
+- [Threads](https://www.threads.com/@baharhancerpilates): Kısa güncellemeler ve sosyal paylaşımlar.
+- [YouTube](https://www.youtube.com/@baharhancerpilates): Pilates, yoga ve stüdyo video içerikleri.
+- [WhatsApp](https://wa.me/905319765656): Bilgi, ücretsiz ön analiz ve deneme randevusu.
+- [Google değerlendirmesi](https://g.page/r/CXKTr3FKScFqEBM/review): Stüdyo için Google yorumu paylaşma sayfası.
+- [Google Haritalar](https://www.google.com/maps/place/Bahar+Han%C3%A7er+Pilates+Yoga/@36.8124819,34.5951655,17z/data=!3m1!4b1!4m6!3m5!1s0x1527f31a5b0d93e1:0x6ac1494a71af9372!8m2!3d36.8124819!4d34.5951655!16s%2Fg%2F11x86ng2lb?hl=tr&entry=ttu): Bahar Hançer Pilates Yoga işletme profili ve doğru stüdyo konumu.

@@ -1,0 +1,19 @@
+.philosophy-photo { position: relative; overflow: hidden; }
+.philosophy-photo img { object-position: center; }
+.photo-caption { position: absolute; right: 0; bottom: 2.5rem; max-width: 17rem; padding: 1.1rem 1.25rem; display: grid; gap: .3rem; background: var(--paper); }
+.photo-caption span { color: var(--gold); font-size: .75rem; font-weight: 700; letter-spacing: .1em; }
+.photo-caption b { font: 500 1.1rem/1.25 var(--serif); }
+.philosophy-intro { max-width: 35rem; margin: 1.4rem 0 2.1rem; color: #536057; font-size: 1rem; line-height: 1.75; }
+.philosophy .principles > div { padding: 1.15rem 0; }
+.philosophy .principles p { line-height: 1.65; }
+.philosophy-link { margin-top: 2rem; }
+@media (max-width: 800px) { .photo-caption { bottom: 0; right: 0; } }
+
+.insta-media { position: relative; background: var(--ink); }
+.insta-grid video { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(.72); transition: transform .5s ease, filter .5s ease; }
+.insta-grid a:hover video { transform: scale(1.06); filter: saturate(1); }
+.media-badge { position: absolute; right: .9rem; top: .9rem; width: 2.5rem; height: 2.5rem; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.72); border-radius: 50%; background: rgba(31,44,36,.7); color: white; font-size: .8rem; line-height: 1; backdrop-filter: blur(8px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .insta-grid video { transition: none; }
+}

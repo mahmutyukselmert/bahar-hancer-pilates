@@ -1,0 +1,31 @@
+# Bahar Hançer Pilates & Yoga — public website
+# AI-readable guides: https://mersinpilates.com.tr/llms.txt and /llms-full.txt
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-AdsBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mersinpilates.com.tr/sitemap.xml
